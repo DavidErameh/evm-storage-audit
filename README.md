@@ -74,4 +74,10 @@ Slither detected `reentrancy-eth` (HIGH-01) and `missing-zero-check` (LOW-01), a
 - [Formal Audit Report (`reports/AUDIT_REPORT.md`)](reports/AUDIT_REPORT.md)
 - [Raw Slither Output (`reports/slither-output.md`)](reports/slither-output.md)
 
+### Verified Test Metrics
+
+- **Exploit PoCs (`test/ExploitPoC.t.sol`):** `5` passing (`ReentrancyDrainsVault`, `SignatureReplay`, `FeeOnTransferInsolvency`, `ZeroOracleAcceptsGarbageSignature`, `TransferOwnershipToZeroBricksAdmin`)
+- **Hardened regression tests:** `10` passing
+- **Stateful invariants (`HardenedInvariantTest`):** `3` invariants × `1,000` runs × `50` depth (`50,000` calls, `0` reverts)
+
 > **Warning:** `src/StorageEscrowVulnerable.sol` is intentionally broken for educational demonstration. **Never deploy it.**
